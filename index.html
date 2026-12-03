@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Sojib Hossain · Developer · মোঃ সজীব হোসেন</title>
+<meta name="description" content="Md Sojib Hossain (মোঃ সজীব হোসেন): open-source developer. Projects, tech stack, build instructions and contribution notes for MatraKi Keyboard, a GPL-3.0 Bangla input method in C++, Rust and Kotlin.">
+<meta name="author" content="Md Sojib Hossain">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0B0C; --panel:#121416; --line:#24272b; --text:#F2EEE6; --muted:#a8a296;
+    --brass:#C9A961; --brass-dim:#8f7a48;
+    --serif:"Tiro Bangla", Georgia, serif; --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--serif);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--brass);text-decoration:none;border-bottom:1px solid rgba(201,169,97,.35)}
+  a:hover{border-bottom-color:var(--brass)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
+  header.top{border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;font-family:var(--mono);font-size:14px}
+  header.top .who{color:var(--text);border:0}
+  header.top nav a{margin-left:20px;color:var(--muted);border:0}
+  header.top nav a:hover{color:var(--brass)}
+  .hero{padding:88px 0 56px}
+  .kicker{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+  h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:14px 0 6px;font-weight:400}
+  .bn-name{font-size:clamp(24px,3.6vw,32px);color:var(--muted);margin:0 0 26px}
+  .lead{font-size:20px;max-width:680px;margin:0 0 10px}
+  .lead.bn{color:var(--muted);font-size:19px}
+  .links{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{font-family:var(--mono);font-size:14px;padding:10px 16px;border:1px solid var(--line);border-radius:8px;color:var(--text)}
+  .btn:hover{border-color:var(--brass);color:var(--brass)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-weight:400;font-size:30px;margin:0 0 6px}
+  h2 .bn{color:var(--muted);font-size:22px;margin-left:10px}
+  h3{font-weight:400;font-size:24px;margin:0}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:28px;margin-bottom:20px}
+  .card .meta{font-family:var(--mono);font-size:13px;color:var(--muted);margin:6px 0 16px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;padding:0;list-style:none}
+  .tags li{font-family:var(--mono);font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--brass-dim);color:var(--brass)}
+  ul.plain{padding-left:20px;margin:10px 0}
+  ul.plain li{margin:4px 0}
+  pre{background:#060708;border:1px solid var(--line);border-radius:10px;padding:16px 18px;overflow-x:auto;font-family:var(--mono);font-size:13.5px;line-height:1.6;color:#e6e1d6;margin:12px 0 18px}
+  code{font-family:var(--mono);font-size:.86em;color:#e6e1d6;background:#060708;border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+  pre code{border:0;padding:0;background:none}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .grid .card{margin:0;padding:22px}
+  .grid h4{margin:0 0 8px;font-weight:400;font-size:19px;color:var(--brass)}
+  .grid p{margin:0;color:var(--muted);font-size:16px}
+  .tree{font-family:var(--mono);font-size:13.5px;color:var(--muted)}
+  .tree b{color:var(--text);font-weight:600}
+  footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-family:var(--mono);font-size:13px}
+  @media (max-width:640px){header.top nav a{margin-left:12px}.hero{padding:56px 0 40px}.card{padding:20px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="who" href="#">sojibcreates-maker</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#build">Build</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="kicker">Open-source developer · Bangla language tooling</div>
+    <h1>Md Sojib Hossain</h1>
+    <p class="bn-name" lang="bn">মোঃ সজীব হোসেন</p>
+    <p class="lead">I build free, open-source software for typing and processing Bangla: input-method engines for desktop (C++17, Rust, Qt) and Android (Kotlin). Everything here is GPL-3.0, with the full source, build instructions and issue tracker on GitHub.</p>
+    <p class="lead bn" lang="bn">বাংলা লেখার জন্য ফ্রি ও ওপেন-সোর্স সফটওয়্যার বানাই: ডেস্কটপ (C++17, Rust, Qt) আর অ্যান্ড্রয়েডের (Kotlin) ইনপুট মেথড ইঞ্জিন। সব কোড GPL-3.0 লাইসেন্সে GitHub-এ খোলা।</p>
+    <div class="links">
+      <a class="btn" href="https://github.com/sojibcreates-maker">GitHub ↗</a>
+      <a class="btn" href="https://github.com/sojibcreates-maker/MatraKi-Keyboard">MatraKi source ↗</a>
+      <a class="btn" href="#build">Build from source</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <h2>Projects <span class="bn" lang="bn">প্রজেক্ট</span></h2>
+    <p class="sub">Source code, licences and where to start reading.</p>
+
+    <article class="card">
+      <h3>MatraKi Keyboard <span lang="bn" style="color:var(--muted)">· মাত্রা-কী</span></h3>
+      <div class="meta">GPL-3.0 · C++17 / Rust / Qt5 / Kotlin · Windows · macOS · Linux · Android</div>
+      <p>A Bangla input method engine. On desktop, a Rust phonetic/fixed-layout engine (<code>riti</code>) sits under a C++17 + Qt5 frontend, with platform backends for Fcitx5 and IBus (Wayland and X11), macOS InputMethodKit and Windows. On Android it is a standalone Kotlin <code>InputMethodService</code> with no AndroidX dependency (minSdk 24). The desktop engine builds on the open-source OpenBangla Keyboard / riti codebase.</p>
+      <p lang="bn" style="color:var(--muted)">বাংলা ইনপুট মেথড ইঞ্জিন: ডেস্কটপে Rust-এ লেখা <code>riti</code> ইঞ্জিনের ওপর C++17/Qt5 ফ্রন্টএন্ড, লিনাক্সে Fcitx5 ও IBus; অ্যান্ড্রয়েডে Kotlin-এ লেখা আলাদা কিবোর্ড সার্ভিস।</p>
+      <ul class="plain">
+        <li><b>Language layer:</b> a JSON auto-correct table (~38.5k entries in <code>data/autocorrect.json</code>), suffix stemming for Bangla inflections, verb-conjugation tables and next-word ranking.</li>
+        <li><b>Layouts:</b> Avro-style phonetic, Probhat, National (Jatiya), Munir Optima, Borno, Avro Easy; on Android also Unijoy, Bijoy, InScript and a handwriting pad.</li>
+        <li><b>Tests &amp; CI:</b> Android unit tests (<code>gradle :app:testDebugUnitTest</code>) and GitHub Actions workflows for CI, desktop packaging, Android release assets and site deploy.</li>
+      </ul>
+      <div class="tree">
+        <b>src/engine/riti</b> Rust engine · <b>src/engine/fcitx</b> · <b>src/engine/ibus</b> · <b>src/engine/macos</b> · <b>src/engine/windows</b> · <b>src/frontend</b> Qt UI · <b>android/</b> Kotlin IME · <b>data/</b> dictionaries · <b>tools/make-pkgs</b> packaging
+      </div>
+      <ul class="tags">
+        <li>C++17</li><li>Rust</li><li>Qt5</li><li>CMake</li><li>Kotlin</li><li>Fcitx5</li><li>IBus</li><li>InputMethodKit</li><li>GitHub Actions</li>
+      </ul>
+      <p style="margin-top:16px">
+        <a href="https://github.com/sojibcreates-maker/MatraKi-Keyboard">Repository</a> ·
+        <a href="https://github.com/sojibcreates-maker/MatraKi-Keyboard/releases">Releases</a> ·
+        <a href="https://github.com/sojibcreates-maker/MatraKi-Keyboard/blob/main/CHANGELOG.md">Changelog</a> ·
+        <a href="https://github.com/sojibcreates-maker/MatraKi-Keyboard/blob/main/CONTRIBUTING.md">Contributing</a> ·
+        <a href="https://github.com/sojibcreates-maker/MatraKi-Keyboard/issues">Issues</a> ·
+        <a href="https://github.com/sojibcreates-maker/MatraKi-Keyboard/blob/main/LICENSE">LICENSE</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>OmniHub</h3>
+      <div class="meta">Python · Linux · Windows · macOS</div>
+      <p>A cross-platform Python installer and launcher that sets up a local OmniRoute model gateway in one step.</p>
+      <p><a href="https://github.com/sojibcreates-maker/OmniHub">Repository</a></p>
+    </article>
+  </section>
+
+  <section id="build">
+    <h2>Build from source <span class="bn" lang="bn">সোর্স থেকে বিল্ড</span></h2>
+    <p class="sub">Short version of the steps in the MatraKi README.</p>
+
+    <h3 style="font-size:20px">Linux desktop (CMake, Qt5, Rust)</h3>
+    <pre><code>git clone https://github.com/sojibcreates-maker/MatraKi-Keyboard.git
+cd MatraKi-Keyboard
+chmod +x install.sh
+./install.sh</code></pre>
+
+    <h3 style="font-size:20px">Android (JDK 17, Android SDK 34, Gradle 8.x)</h3>
+    <pre><code>git clone https://github.com/sojibcreates-maker/MatraKi-Keyboard.git
+cd MatraKi-Keyboard/android
+echo "sdk.dir=/path/to/Android/sdk" &gt; local.properties
+gradle :app:assembleDebug        # app/build/outputs/apk/debug/app-debug.apk
+gradle :app:testDebugUnitTest    # unit tests</code></pre>
+    <p>A signed release uses your own keystore in a git-ignored <code>android/keystore.properties</code>. No keys or secrets are stored in the repository.</p>
+    <p lang="bn" style="color:var(--muted)">রিলিজ সাইন করতে নিজের কীস্টোর লাগবে; রিপোজিটরিতে কোনো গোপন চাবি রাখা হয় না।</p>
+  </section>
+
+  <section id="contribute">
+    <h2>Contributing <span class="bn" lang="bn">অবদান</span></h2>
+    <p class="sub">Bug reports, dictionary fixes and code are all welcome.</p>
+    <div class="grid">
+      <div class="card"><h4>1 · Open an issue</h4><p>Describe the bug with steps to reproduce, your OS and the keyboard version.</p></div>
+      <div class="card"><h4>2 · Fork &amp; branch</h4><p>Use a descriptive branch name such as <code>fix/…</code> or <code>feature/…</code>, and Conventional Commit messages.</p></div>
+      <div class="card"><h4>3 · Pull request</h4><p>Keep changes focused, add tests where you can, and follow the Code of Conduct.</p></div>
+    </div>
+    <p style="margin-top:20px">Dictionary work (spellings, auto-correct pairs, verb forms) lives in <code>data/</code> and is the easiest place to start.</p>
+    <p lang="bn" style="color:var(--muted)">বানান বা অটো-কারেক্ট শব্দ যোগ করতে চাইলে <code>data/</code> ফোল্ডার দিয়ে শুরু করা সবচেয়ে সহজ।</p>
+  </section>
+
+  <section id="stack">
+    <h2>Tech stack <span class="bn" lang="bn">যা দিয়ে কাজ করি</span></h2>
+    <div class="grid" style="margin-top:22px">
+      <div class="card"><h4>Systems</h4><p>C++17, Rust, CMake, Qt5</p></div>
+      <div class="card"><h4>Input methods</h4><p>Fcitx5, IBus, macOS InputMethodKit, Android InputMethodService</p></div>
+      <div class="card"><h4>Mobile</h4><p>Kotlin, Gradle, JUnit</p></div>
+      <div class="card"><h4>Tooling</h4><p>Python, Git, GitHub Actions, GitHub Pages</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact <span class="bn" lang="bn">যোগাযোগ</span></h2>
+    <p>The best way to reach me about code is an issue or discussion on GitHub.</p>
+    <p>
+      <a href="https://github.com/sojibcreates-maker">github.com/sojibcreates-maker</a><br>
+      <a href="https://www.facebook.com/hossain.sojibs">facebook.com/hossain.sojibs</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Md Sojib Hossain · Site source: <a href="https://github.com/sojibcreates-maker/sojibcreates-maker.github.io">sojibcreates-maker.github.io</a></div>
+</footer>
+
+</body>
+</html>
