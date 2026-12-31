@@ -29,7 +29,7 @@
 <meta name="twitter:description" content="Free, open-source apps for Bangla speakers: MatraKi Keyboard, Sinduk, Veil VPN, AgentHub and more.">
 <meta name="twitter:image" content="https://sojib.is-a.dev/assets/og-image.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Md Sojib Hossain","alternateName":"মোঃ সজীব হোসেন","url":"https://sojib.is-a.dev/","image":"https://sojib.is-a.dev/assets/og-image.jpg","jobTitle":"Open-source software developer","knowsLanguage":["bn","en"],"sameAs":["https://github.com/sojibcreates-maker","https://www.facebook.com/hossain.sojibs"],"knowsAbout":["Bangla input methods","Rust","C++","Kotlin","Swift","Android","Linux"]}
+{"@context":"https://schema.org","@type":"Person","name":"Md Sojib Hossain","alternateName":"মোঃ সজীব হোসেন","url":"https://sojib.is-a.dev/","image":"https://sojib.is-a.dev/assets/img/portrait.webp","jobTitle":"Open-source software developer","knowsLanguage":["bn","en"],"sameAs":["https://github.com/sojibcreates-maker","https://www.facebook.com/hossain.sojibs"],"knowsAbout":["Bangla input methods","Rust","C++","Kotlin","Swift","Android","Linux"]}
 </script>
 <style>
 @font-face{font-family:"Inter";src:url(assets/fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -94,6 +94,17 @@ h1.bn span{color:var(--r)}
 .emb .tag{position:absolute;right:2%;bottom:9%;background:var(--paper2);border:1.5px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;line-height:1.35;box-shadow:0 12px 26px -16px rgba(0,0,0,.35)}
 .emb .tag b{display:block;font-size:15px}
 .emb .tag .bn{font-size:15px;color:var(--g)}
+a.brand{color:inherit}
+.disc.av{display:block;object-fit:cover;background:var(--g)}
+/* about */
+.about{display:grid;grid-template-columns:380px 1fr;gap:64px;align-items:center;margin:72px 0 0}
+.pf{margin:0;background:var(--paper2);border:1.5px solid var(--line);border-radius:32px;padding:14px;box-shadow:0 30px 60px -38px rgba(4,65,47,.55);transform:rotate(-1.2deg)}
+.pf:before{inset:5px;border-radius:30px}
+.pf img{display:block;width:100%;height:auto;border-radius:22px;aspect-ratio:5/6;background:#EFE3C8}
+.ab h2{font-size:64px;line-height:1.2;margin:14px 0 0;color:var(--gd);font-weight:400}
+.ab h2 span{color:var(--r)}
+.ab .lead{max-width:600px}
+.eyebrow .bn{letter-spacing:0;text-transform:none;font-size:15px;font-weight:400}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper2);border-radius:28px;border:1.5px solid var(--line)}
 .st{padding:28px 32px;position:relative}
@@ -185,6 +196,8 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:32px 0 44px;f
  .mk{grid-template-columns:1fr;gap:16px}
  .grid{grid-template-columns:1fr 1fr}
  .two{grid-template-columns:1fr}
+ .about{grid-template-columns:300px 1fr;gap:40px}
+ .ab h2{font-size:52px}
  .ct{grid-template-columns:auto 1fr}.ct .bt{grid-column:1/-1}
 }
 @media (max-width:760px){
@@ -206,6 +219,11 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:32px 0 44px;f
  .st b{font-size:34px}
  .st span{font-size:12.5px;line-height:1.35}.st span.bn{font-size:14px;margin-top:4px}
  .band{margin-top:48px}
+ .about{grid-template-columns:1fr;gap:26px;margin-top:44px}
+ .pf{max-width:320px;width:86%;justify-self:center;padding:10px;border-radius:26px}
+ .pf:before{inset:4px;border-radius:24px}
+ .pf img{border-radius:18px}
+ .ab h2{font-size:46px}
  .sh{display:block;margin:40px 0 20px}
  .sh h2{font-size:32px}.sh h2 .bn{display:block;margin:4px 0 0;font-size:27px}
  .sh p{margin-top:10px}
@@ -252,7 +270,7 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:32px 0 44px;f
 </svg>
 <div class="w">
  <header class="nav">
-  <div class="brand"><span class="disc bn" lang="bn">স</span>Md Sojib Hossain</div>
+  <a class="brand" href="#about"><img class="disc av" src="assets/img/avatar-96.webp" srcset="assets/img/avatar-96.webp 1x, assets/img/avatar-192.webp 2x" width="38" height="38" alt="Md Sojib Hossain">Md Sojib Hossain</a>
   <nav aria-label="Sections"><a href="#matraki">MatraKi</a><a href="#work">Work</a><a href="#releases">Releases</a><a href="#contact">Contact</a></nav>
   <a class="gh" href="https://github.com/sojibcreates-maker" rel="me">GitHub →</a>
  </header>
@@ -285,6 +303,19 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:32px 0 44px;f
   <div class="st"><b>88</b><span>published releases</span><span class="bn" lang="bn">প্রকাশিত রিলিজ</span></div>
   <div class="st"><b>5</b><span>platforms shipped</span><span class="bn" lang="bn">প্ল্যাটফর্মে চলে</span></div>
  </section>
+
+ <section class="about" id="about" aria-labelledby="about-h">
+  <figure class="pf kborder"><img src="assets/img/portrait.webp" srcset="assets/img/portrait.webp 800w, assets/img/portrait@2x.webp 1600w" sizes="(max-width:760px) 86vw, 380px" width="800" height="960" loading="lazy" decoding="async" alt="Md Sojib Hossain"></figure>
+  <div class="ab">
+   <span class="eyebrow"><i></i>About · <span class="bn" lang="bn">আমার কথা</span></span>
+   <h2 id="about-h" class="bn" lang="bn">আমি সজীব<span>।</span></h2>
+   <p class="lead">I'm Md Sojib Hossain. I build free, open-source software so Bangla speakers can type, store and share in their own language on every device, from MatraKi Keyboard to Sinduk and Veil VPN.</p>
+   <p class="lead bn" lang="bn">নিজের ভাষায় লেখা, রাখা আর শেয়ার করা যেন সবার জন্য সহজ হয়, সেজন্য ফ্রি ও ওপেন-সোর্স সফটওয়্যার বানাই।</p>
+   <p class="lead">Every app is public on GitHub, with its source code and release notes.</p>
+   <div class="cta"><a class="btn p" href="https://github.com/sojibcreates-maker" rel="me">GitHub profile →</a><a class="btn s" href="#contact">Say hello</a></div>
+  </div>
+ </section>
+
 
  <div class="band" aria-hidden="true"><div class="stitch"></div><svg viewBox="0 0 100 100"><use href="#shapla"/></svg><div class="stitch"></div></div>
 
