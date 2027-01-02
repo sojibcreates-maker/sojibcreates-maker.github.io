@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="gdisc" cx=".36" cy=".28" r=".85"><stop offset="0" stop-color="#14A174"/><stop offset=".55" stop-color="#006A4E"/><stop offset="1" stop-color="#04412F"/></radialGradient>
+<radialGradient id="cdisc" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#FFFCF4"/><stop offset=".6" stop-color="#F6EEDC"/><stop offset="1" stop-color="#E6D5B0"/></radialGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F04157"/><stop offset=".7" stop-color="#D7263D"/><stop offset="1" stop-color="#B01A2F"/></linearGradient>
+<radialGradient id="sunr" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FF6A7C"/><stop offset=".55" stop-color="#D7263D"/><stop offset="1" stop-color="#A3152A"/></radialGradient>
+<linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#EFE3C8"/></linearGradient>
+<linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18A877"/><stop offset="1" stop-color="#006A4E"/></linearGradient>
+<linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B8A63"/><stop offset=".45" stop-color="#006A4E"/><stop offset="1" stop-color="#04412F"/></linearGradient>
+<clipPath id="disc"><circle cx="256" cy="256" r="256"/></clipPath>
+
+</defs>
+<g clip-path="url(#disc)"><circle cx="256" cy="256" r="256" fill="url(#cdisc)"/><circle cx="256" cy="388.5" r="86" fill="#D7263D" fill-opacity=".10"/><circle cx="256" cy="388.5" r="74" fill="url(#sunr)"/><path d="M242.4 340.4Q262.8 227.4 285.4 80.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="22" stroke-linecap="round" transform="translate(0 7)"/><path d="M75.2 207.1Q163.1 180.8 192.7 94.1Q104.8 120.3 75.2 207.1Z" fill="#000" fill-opacity="0.16" transform="translate(0 7)"/><path d="M75.2 207.1Q104.8 293.8 192.7 320.1Q163.1 233.3 75.2 207.1Z" fill="#000" fill-opacity="0.16" transform="translate(0 7)"/><path d="M436.8 207.1Q407.2 120.3 319.3 94.1Q348.9 180.8 436.8 207.1Z" fill="#000" fill-opacity="0.16" transform="translate(0 7)"/><path d="M436.8 207.1Q348.9 233.3 319.3 320.1Q407.2 293.8 436.8 207.1Z" fill="#000" fill-opacity="0.16" transform="translate(0 7)"/><path d="M242.4 340.4Q262.8 227.4 285.4 80.5" fill="none" stroke="#006A4E" stroke-width="22" stroke-linecap="round"/><path d="M75.2 207.1Q163.1 180.8 192.7 94.1Q104.8 120.3 75.2 207.1Z" fill="url(#leaf)"/><path d="M75.2 207.1Q104.8 293.8 192.7 320.1Q163.1 233.3 75.2 207.1Z" fill="url(#leaf)"/><path d="M436.8 207.1Q407.2 120.3 319.3 94.1Q348.9 180.8 436.8 207.1Z" fill="url(#leaf)"/><path d="M436.8 207.1Q348.9 233.3 319.3 320.1Q407.2 293.8 436.8 207.1Z" fill="url(#leaf)"/><path d="M0 410.5Q256 396.5 512 410.5V512H0Z" fill="url(#land)"/>
+<ellipse cx="256" cy="150" rx="230" ry="150" fill="url(#gloss)"/>
+<circle cx="256" cy="256" r="251" fill="none" stroke="#04412F" stroke-opacity=".28" stroke-width="10"/>
+</g></svg>
